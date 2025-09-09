@@ -6,7 +6,7 @@ export default function Hero() {
       className="w-full h-[824px] bg-cover bg-center bg-no-repeat"
       style={{
         backgroundImage:
-          "url('https://i.ibb.co/7JsfbZhY/JBL-e-Comm-JBLPro-Category-Headers-Passive-PA-800x400.jpg')",
+          "url('https://i.postimg.cc/C12hs44v/1f43c2a930b32c336663a7b18706680ce1f44c80.png')",
       }}
     >
       <div className="flex justify-start items-center h-full max-w-[1320px] mx-auto px-3">

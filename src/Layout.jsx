@@ -7,7 +7,7 @@ import Trending from "./Component/Trending";
 export default function Layout() {
   return (
     <div>
-      <div className="sticky top-0 right-0 left-0 bg-white bg-opacity-40">
+      <div className="sticky top-0 right-0 left-0 bg-white bg-opacity-40 z-50">
         <Navber />
       </div>
       <Hero />
