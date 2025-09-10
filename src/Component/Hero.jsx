@@ -17,14 +17,14 @@ export default function Hero() {
             Connect with top music teachers and find your <br /> perfect sound.
           </p>
           <div className="flex gap-5 mt-6">
-            <button className="bg-yellow-700 py-2 px-4 rounded-3xl text-white">Shop Now</button>
-            <button className="border border-yellow-600 py-2 px-4 rounded-3xl text-white">Find Lessons</button>
+            <button className="bg-[#A67C52] py-2 px-4 rounded-3xl text-white">Shop Now</button>
+            <button className="border border-[#A67C52] py-2 px-4 rounded-3xl text-white">Find Lessons</button>
           </div>
           <div className="flex flex-wrap gap-8 text-white mt-36">
-            <di>
+            <div>
                 <h4 className="font-semibold text-3xl text-center">50K+</h4>
                 <p>Active Listings</p>
-            </di>
+            </div>
             <div>
                 <h4 className="font-semibold text-3xl text-center">15K+</h4>
                 <p>Happy Musicians</p>

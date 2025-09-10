@@ -3,6 +3,11 @@ import Navber from "./Component/Navber";
 import Hero from "./Component/Hero";
 import Shop from "./Component/Shop";
 import Trending from "./Component/Trending";
+import TopMusic from "./Component/TopMusic";
+import About from "./Component/About";
+import Plan from "./Component/Plan";
+import HouWorks from "./Component/HowWorks";
+import Footer from "./Component/Footer";
 
 export default function Layout() {
   return (
@@ -13,6 +18,11 @@ export default function Layout() {
       <Hero />
       <Shop/>
       <Trending/>
+      <TopMusic/>
+      <About/>
+      <Plan/>
+      <HouWorks/>
+      <Footer/>
     </div>
   );
 }

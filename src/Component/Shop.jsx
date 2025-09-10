@@ -24,21 +24,21 @@ export default function Shop() {
       className: "bg-[#DBEAFE] text-[#155DFC]",
     },
     {
-      id: 1,
+      id: 3,
       icon: <FaDrumSteelpan />,
       name: "Drums",
       totalItems: "6,800+ items",
       className: "bg-[#FFE2E2] text-[#E7000B]",
     },
     {
-      id: 1,
+      id: 4,
       icon: <FaHeadphones />,
       name: "Audio Equipment",
       totalItems: "15,300+ items",
       className: "bg-[#F3E8FF] text-[#9810FA]",
     },
     {
-      id: 1,
+      id: 5,
       icon: <HiOutlineMicrophone />,
       name: "Microphones",
       totalItems: "4,100+ items",
@@ -46,7 +46,7 @@ export default function Shop() {
       iconColor: "",
     },
     {
-      id: 1,
+      id: 6,
       icon: <GiRocket />,
       name: "Others",
       totalItems: "3,200+ items",
@@ -56,7 +56,7 @@ export default function Shop() {
   ];
   return (
     <div className="text-center max-w-[1320px] mx-auto mt-24">
-      <h4 className="text-3xl font-bold pb-2 text-gray-800">
+      <h4 className=" pb-2 text-h4">
         Shop by Category
       </h4>
       <p>

@@ -96,12 +96,12 @@ export default function Trending() {
       <div className="max-w-[1320px] mx-auto py-10 px-3">
         <div className="flex justify-between items-center">
           <div>
-            <h4 className="font-bold text-3xl">Trending Now</h4>
+            <h4 className="text-h4">Trending Now</h4>
             <p className="text-gray-800 py-4">
               Hot deals that musicians are loving
             </p>
           </div>
-          <button className="text-yellow-900 py-1 px-3 border border-yellow-800 rounded-2xl flex items-center gap-2">
+          <button className="text-[#A67C52] py-1 px-3 border border-[#A67C52] rounded-2xl flex items-center gap-2">
             <p>See all</p>{" "}
             <p>
               <GoArrowUpRight size={18} />
@@ -120,7 +120,7 @@ export default function Trending() {
                     <div className="relative">
                       {/* image */}
                       <img
-                        className="rounded-t-lg w-[300px] h-[284px]"
+                        className="rounded-t-lg w-[300px] h-[284px] pb-4"
                         src={i?.image}
                         alt=""
                       />
@@ -151,7 +151,7 @@ export default function Trending() {
                     <p className="text-gray-700 font-semibold text-lg">
                       {i?.name}
                     </p>
-                    <p className="text-sm flex items-center gap-1">
+                    <p className="text-sm flex items-center gap-1 py-2">
                       <span>
                         <CiLocationOn />
                       </span>
@@ -164,7 +164,7 @@ export default function Trending() {
                   </div>
                   <div className="px-3 py-4">
                     <div>
-                      <button className="bg-[#A67C52] px-3 py-1 rounded-2xl w-full text-white">
+                      <button className="bg-[#A67C52] px-3 py-1 rounded-lg w-full text-white">
                         <span>
                           {i?.mainbtntt ? (
                             <span className="flex justify-center items-center gap-2">

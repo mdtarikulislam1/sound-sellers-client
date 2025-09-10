@@ -86,24 +86,24 @@ export default function Navber() {
           <div className="flex gap-3 items-center">
             <div className="relative inline-block">
               {/* Badge */}
-              <p className="absolute -top-2 -right-2 border border-[#78350F] bg-white text-[#78350F] rounded-full w-4 h-4 flex items-center justify-center text-[10px]">
+              <p className="absolute -top-2 -right-2 border border-[#A67C52] bg-white text-[#A67C52] rounded-full w-4 h-4 flex items-center justify-center text-[10px]">
                 3
               </p>
 
               {/* Heart Icon */}
               <div>
-                <FaHeart color="#78350F" size={25} />
+                <FaHeart color="#A67C52" size={25} />
               </div>
             </div>
             <div className="relative inline-block">
               {/* Badge */}
-              <p className="absolute -top-2 -right-2 border border-[#78350F] bg-white text-[#78350F] rounded-full w-4 h-4 flex items-center justify-center text-[10px]">
+              <p className="absolute -top-2 -right-2 border border-[#A67C52] bg-white text-[#A67C52] rounded-full w-4 h-4 flex items-center justify-center text-[10px]">
                 2
               </p>
 
               {/* Heart Icon */}
               <div>
-                <FaShoppingCart color="#78350F" size={25} />
+                <FaShoppingCart color="#A67C52" size={25} />
               </div>
             </div>
             {/* Profile */}
@@ -132,7 +132,7 @@ export default function Navber() {
               </li>
             </ul>
             {/* btn */}
-            <button className="bg-yellow-800 py-2 px-3 rounded-3xl hidden md:flex text-gray-50">Sell your gear</button>
+            <button className="bg-[#A67C52] py-1 px-3 rounded-3xl hidden md:flex text-gray-50">Sell your gear</button>
           </div>
         </div>
       </div>
