@@ -111,7 +111,7 @@ export default function Trending() {
         <div className="flex justify-center items-center">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
             {items.map((i) => (
-              <div
+              <div data-aos="zoom-out-up"
                 className="bg-white shadow border  border-gray-200 rounded-t-lg"
                 key={i?.id}
               >

@@ -70,7 +70,7 @@ export default function TopMusic() {
       <div className="flex justify-center items-center">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
           {items.map((i) => (
-            <div
+            <div data-aos="fade-up"
               className="bg-white border border-gray-200 rounded-xl"
               key={i?.id}
             >

@@ -64,15 +64,17 @@ export default function Shop() {
         trusted sellers worldwide
       </p>
 
-      <div className="my-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mx-3">
+    <div className="flex justify-center items-center">
+        <div className="my-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mx-3">
         {items.map((item) => (
-          <div className="bg-white shadow-lg border border-gray-200 flex flex-col justify-center items-center rounded-lg p-5 max-w-50" key={item?.id}>
+          <div data-aos="zoom-in-down" className="bg-white shadow-lg border border-gray-200 flex flex-col justify-center items-center rounded-lg p-5 max-w-50" key={item?.id}>
            <div className={`${item?.className} w-10 h-10 flex justify-center items-center rounded-lg`}>{item.icon}</div>
            <p className="font-semibold text-lg pt-3">{item?.name}</p>
            <p className="text-sm">{item?.totalItems}</p>
           </div>
         ))}
       </div>
+    </div>
     </div>
   );
 }

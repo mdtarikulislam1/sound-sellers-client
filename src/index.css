@@ -3,6 +3,8 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+
+
 /* Tailwind re use */
 :root{
       font-family: "Inter", sans-serif;

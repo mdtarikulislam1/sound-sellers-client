@@ -1,110 +1,102 @@
 import React from "react";
 import { SlSocialFacebook } from "react-icons/sl";
-import { FaTwitter } from "react-icons/fa";
-import { CiTwitter } from "react-icons/ci";
+import { FaTwitter, FaStrava } from "react-icons/fa";
 import { AiOutlineYoutube } from "react-icons/ai";
 import { MdOutlineSecurity } from "react-icons/md";
 import { VscArchive } from "react-icons/vsc";
-import { FaStrava } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <div className="bg-[#1F1F1F] px-3 py-20">
+    <footer className="bg-[#1F1F1F] px-6 py-12">
       <div className="max-w-[1320px] mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-20">
-          {/* icon and text */}
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center">
+        {/* Grid Sections */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          {/* 1. Logo + Social */}
+          <div className="flex flex-col gap-4">
+            <div className="flex items-center gap-2">
               <img
                 className="w-16 h-10"
-                src="https://i.ibb.co.com/mCsNZsG7/images-removebg-preview.png"
+                src="https://i.ibb.co/mCsNZsG7/images-removebg-preview.png"
                 alt="Company logo"
               />
               <h4 className="text-2xl text-white font-bold">SoundSellers</h4>
             </div>
-            <p className="text-[13px] text-[#A8A29E]">
+            <p className="text-[#A8A29E] text-sm">
               The premier marketplace for musical instruments and equipment.
               Connect with musicians, find your perfect gear, and grow your
               musical journey.
             </p>
-            <div className="flex items-center gap-3 text-gray-400 text-xl my-2">
+            <div className="flex gap-3 text-gray-400 text-xl flex-wrap">
               <SlSocialFacebook />
               <FaTwitter />
-              <CiTwitter />
               <AiOutlineYoutube />
             </div>
           </div>
-          {/* Market place */}
-          <div className="">
-            <h4 className="text-gray-200 font-semibold">Marketplace</h4>
-            <ul className="text-[#A8A29E] text-sm">
-              <li>
-                <a href="">Guitars</a>
-              </li>
-              <li>
-                <a href="">Keyboards</a>
-              </li>
-              <li>
-                <a href="">Drums</a>
-              </li>
-              <li>
-                <a href="">Audio Equipment</a>
-              </li>
-              <li>
-                <a href="">Sell Your Gear</a>
-              </li>
+
+          {/* 2. Marketplace */}
+          <div>
+            <h4 className="text-gray-200 font-semibold mb-2">Marketplace</h4>
+            <ul className="text-[#A8A29E] text-sm space-y-1">
+              <li><a href="">Guitars</a></li>
+              <li><a href="">Keyboards</a></li>
+              <li><a href="">Drums</a></li>
+              <li><a href="">Audio Equipment</a></li>
+              <li><a href="">Sell Your Gear</a></li>
             </ul>
           </div>
-          {/* Support */}
-          <div className="">
-            <h4 className="text-gray-200 font-semibold">Support</h4>
-            <ul className="text-[#A8A29E] text-sm">
-              <li>
-                <a href="">Contact Us</a>
-              </li>
-              <li>
-                <a href="">FAQ’s</a>
-              </li>
-              <li>
-                <a href="">About Us</a>
-              </li>
+
+          {/* 3. Support */}
+          <div>
+            <h4 className="text-gray-200 font-semibold mb-2">Support</h4>
+            <ul className="text-[#A8A29E] text-sm space-y-1">
+              <li><a href="">Contact Us</a></li>
+              <li><a href="">FAQ’s</a></li>
+              <li><a href="">About Us</a></li>
             </ul>
           </div>
-          {/* mail */}
-          <div >
-            <h4 className="text-white font-semibold">Stay Updated</h4>
-            <p className="text-[13px] text-[#A8A29E] py-2">Get the latest deals and music news delivered to your inbox.</p>
-            <div></div>
-           <form className="flex items-center gap-2">
-             <input className="bg-[#F6F2EE] py-2 px-4 rounded-lg" type="email" placeholder="Enter your email" name="" id="" />
-             <button className="bg-[#A67C52] rounded-lg text-white py-2 px-4" type="submit">Submit</button>
-           </form>
+
+          {/* 4. Newsletter */}
+          <div>
+            <h4 className="text-white font-semibold mb-2">Stay Updated</h4>
+            <p className="text-[#A8A29E] text-sm mb-3">
+              Get the latest deals and music news delivered to your inbox.
+            </p>
+            <form className="flex flex-col 2xl:flex-row gap-2 w-full">
+              <input
+                type="email"
+                placeholder="Enter your email"
+                className="py-2 px-4 rounded-lg flex-1 bg-white"
+              />
+              <button className="bg-[#A67C52] w-40 text-white py-2 px-4 rounded-lg">
+                Submit
+              </button>
+            </form>
           </div>
         </div>
-        {/* coppy right */}
-        <div className="border-t border-gray-500 my-8">
-          <div className="flex justify-between flex-col md:flex-row text-[#A8A29E] text-sm mt-6">
-            <div className="flex items-center gap-3">
-              <div className="flex items-center gap-1">
-                <MdOutlineSecurity />
-                <p>Secure Payments</p>
-              </div>
-              <div className="flex items-center gap-1">
-                <FaStrava />
-                <p>Fast Shipping</p>
-              </div>
+
+        {/* Divider */}
+        <div className="border-t border-gray-500 my-8"></div>
+
+        {/* Copyright */}
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-center flex-wrap gap-4 text-[#A8A29E] text-sm">
+          <div className="flex flex-wrap gap-4">
+            <div className="flex items-center gap-1">
+              <MdOutlineSecurity />
+              <span>Secure Payments</span>
             </div>
-            <div>
-              <p>© 2024 SoundSellers. All rights reserved.</p>
+            <div className="flex items-center gap-1">
+              <FaStrava />
+              <span>Fast Shipping</span>
             </div>
-            <div className="flex gap-2 items-center">
-              <VscArchive />
-              <p>stripe</p>
-              <p>paypal</p>
-            </div>
+          </div>
+          <div>© 2024 SoundSellers. All rights reserved.</div>
+          <div className="flex flex-wrap items-center gap-2">
+            <VscArchive />
+            <span>stripe</span>
+            <span>paypal</span>
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }

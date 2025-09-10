@@ -13,7 +13,7 @@ export default function Plan() {
       name: "Free Sellers",
       cat: "Free",
       des: "Perfect for getting started Sellers",
-      discount:'',
+      discount: "",
       rightt: [
         "Up to 5 product listings",
         "Profile name, profile picture, short bio",
@@ -54,54 +54,66 @@ export default function Plan() {
           Grow your business with the right tools. Start free and scale as you
           grow.
         </p>
-      <div className="align-item">
+        <div className="align-item">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
-          {item.map((i) => (
-            <div
-              className="py-4 px-6 max-w-[339px] relative bg-white border border-gray-300 rounded-lg"
-              key={i?.id}
-            >
-             {
-              i?.discount ? <p className="bg-green-500 absolute top-0 right-0 text-white text-[12px] px-2 py-0.5">{i?.discount}</p>: ''
-             }
-              <div className="flex flex-col justify-center items-center">
-                <div className={`${i?.iconbg} p-3 rounded-full`}>{i?.icon}</div>
-                <p className="text-xl font-lg py-1">{i?.name}</p>
-                <p>{i?.des}</p>
-                <p className="flex items-center">
-                  <span className="font-semibold text-2xl">{i?.cat}</span>
-                  <span>{i?.time}</span>
-                </p>
-              </div>
-              <div className="flex flex-col items-start mb-20">
-                <div className="mt-8">
-                  {i?.rightt.map((a, index) => (
-                    <div className="mt-2" key={index}>
-                      <p className="flex items-center text-nowrap">
+            {item.map((i) => (
+              <div
+                data-aos="fade-up"
+                data-aos-anchor-placement="top-bottom"
+                className="py-4 px-6 max-w-[339px] relative bg-white border border-gray-300 rounded-lg"
+                key={i?.id}
+              >
+                {i?.discount ? (
+                  <p className="bg-green-500 absolute top-0 right-0 text-white text-[12px] px-2 py-0.5">
+                    {i?.discount}
+                  </p>
+                ) : (
+                  ""
+                )}
+                <div className="flex flex-col justify-center items-center">
+                  <div className={`${i?.iconbg} p-3 rounded-full`}>
+                    {i?.icon}
+                  </div>
+                  <p className="text-xl font-lg py-1">{i?.name}</p>
+                  <p>{i?.des}</p>
+                  <p className="flex items-center">
+                    <span className="font-semibold text-2xl">{i?.cat}</span>
+                    <span>{i?.time}</span>
+                  </p>
+                </div>
+                <div className="flex flex-col items-start mb-20">
+                  <div className="mt-8">
+                    {i?.rightt.map((a, index) => (
+                      <div className="mt-2" key={index}>
+                        <p className="flex items-center text-nowrap">
+                          <span>
+                            <IoIosCheckmark size={25} color="green" />
+                          </span>
+                          <span>{a}</span>
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                  <div>
+                    {i?.crost.map((t, index) => (
+                      <p className="flex items-center mt-2 gap-1" key={index}>
                         <span>
-                          <IoIosCheckmark size={25} color="green" />
+                          <FaTimes color="red" size={14} />
                         </span>
-                        <span>{a}</span>
+                        <span>{t}</span>
                       </p>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
-                <div>
-                  {i?.crost.map((t, index) => (
-                    <p className="flex items-center mt-2 gap-1" key={index}>
-                      <span>
-                        <FaTimes color="red" size={14} />
-                      </span>
-                      <span>{t}</span>
-                    </p>
-                  ))}
-                </div>
+                <button
+                  className={`bottom-6 absolute left-2 right-2 rounded-lg py-1 ${i?.btns}`}
+                >
+                  {i?.btnt}
+                </button>
               </div>
-            <button className={`bottom-6 absolute left-2 right-2 rounded-lg py-1 ${i?.btns}`}>{i?.btnt}</button>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
-      </div>
       </div>
     </div>
   );
